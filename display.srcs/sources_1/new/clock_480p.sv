@@ -43,13 +43,13 @@ module clock_480p(
     //MMCM mixed mode cloclk management
     //Used here for clock synthesis
     //
-    MMCME_BASE #(
+    MMCME2_BASE #(
         .CLKFBOUT_MULT_F(MULT_MASTER), 
         .CLKIN1_PERIOD(IN_PERIOD), 
         .CLKOUT0_DIVIDE_F(DIV_5X),
         .CLKOUT1_DIVIDE(DIV_1X),
         .DIVCLK_DIVIDE(DIV_MASTER)
-    ) MMCME_BASE_inst (
+    ) MMCME2_BASE_inst (
         .CLKIN1(clk_100m), 
         .RST(rst),
         .CLKOUT0(clk_pix_5x_unbuf),
@@ -61,6 +61,7 @@ module clock_480p(
         .CLKOUT0B(),
         .CLKOUT1B(), 
         .CLKOUT2(),
+        .CLKOUT2B(),
         .CLKOUT3(), 
         .CLKOUT3B(),
         .CLKOUT4(),
