@@ -63,9 +63,9 @@ module top_square(
     
     logic [3:0] paint_r, paint_g, paint_b;
     always_comb begin
-        paint_r = (square) ? 4'hF : 4'h1;
-        paint_g = (square) ? 4'hF : 4'h3;
-        paint_b = (square) ? 4'hF : 4'h7;
+        paint_r = (square) ? 4'hF : 4'h69;
+        paint_g = (square) ? 4'hF : 4'h0C;
+        paint_b = (square) ? 4'hF : 4'h2A;
     end
     
     logic [3:0] display_r, display_g, display_b;
